@@ -1,157 +1,157 @@
-🎮 *GTA 6 Tracker* — Sat 12 Dec, 02:27 PM
+🎮 *GTA 6 Tracker* — Sun 13 Dec, 06:34 AM
 
 *🔴 LIVE NOW*
-1. ルシアマッチョ化計画
-   stylishnoob4 · Twitch · 11.9K watching
-   https://twitch.tv/stylishnoob4
-2. 🔴Robbing BANK and GANGS in GTA 6
-   Lucky Chamu · YouTube · 7.1K watching
-   https://youtu.be/UGBlLwer4P0
-3. THIS is why GTA 6 won GOTY😈 GTA VI Live
-   MURDASHOW · YouTube · 3.1K watching
-   https://youtu.be/dhOCmSMdtWE
-4. 🌴 TRAIN ENTHUSIAST & HIS HANDLER ROB A BANK TO SUPPORT AN INFANT 🌴 GTA 6 FIRST PLAYTHROUGH
-   PENTA · Twitch · 1.9K watching
+1. LIVE - GUERRA DE GUILDAS E TERROR TALVEZ  - APELAPATO ON 🔴 VEM PRA LIVE!!!
+   Apelapato999 · YouTube · 5.0K watching
+   https://youtu.be/rK_CUdyDOsU
+2. Late Night GTA Session (ca. 65%) 🔥Danach Podcast Statement zu omid - !insta !dna !prime !s
+   NiklasWilson · Twitch · 4.8K watching
+   https://twitch.tv/niklaswilson
+3. 🦐 GTA 6 - TITS, ASS, DRUG MONEY 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢
+   Shylily · Twitch · 3.6K watching
+   https://twitch.tv/shylily
+4. 🦩 GTA VI #8 🦩 GTA 6 🦩 MISIONEO SECUNDARIO 🦩 NO TERMINO ESTE JUEGO HASTA 2027 🦩
+   Roier · Twitch · 3.5K watching
+   https://twitch.tv/roier
+5. ITS THE WEEKEENDDD WATCHING HOME ALONE 2 LATER
+   erobb221 · Twitch · 3.5K watching
+   https://twitch.tv/erobb221
+6. ZERANDO O GTA VI  meu final
+   Amy Games · YouTube · 2.6K watching
+   https://youtu.be/yGMYYucChmM
+7. VIVIENDO LA VIDA DE MILLONARIO en VICE CITY en GTA 6 🌴 #23
+   polman · YouTube · 2.6K watching
+   https://youtu.be/Jd9kDiy9S58
+8. 🌴 CRIMINAL TRAIN ENTHUSIAST RAISES MONEY FOR HIS GIRLFRIEND AND "HIS" CHILD 🌴 GTA 6 FIRST 
+   PENTA · Twitch · 2.2K watching
    https://twitch.tv/penta
-5. WHATS LOVE GOT TO DO WITH IT? 74% | CHAPTER 4 | GTA6 | !sub !prime !discord !youtube
-   muvaellaivy · Twitch · 1.1K watching
-   https://twitch.tv/muvaellaivy
-6. 🐻 GTA VI - Episode 14 - On termine tous les braquages ! 95% ! 🐻 !youtube
-   XababTV · Twitch · 1.1K watching
-   https://twitch.tv/xababtv
-7. GOING TO VAULT ON A FRIDAY | !youtube
-   hankstergirl · Twitch · 1.0K watching
-   https://twitch.tv/hankstergirl
-8. GTA 6 ИГРОФИЛЬМ · РОЗЫГРЫШ В TELEGRAM · Автор: @VOLKOFRENIA
-   GTA6NEWS · Twitch · 1.0K watching
-   https://twitch.tv/gta6news
 
 *📱 HOT SHORTS*
-1. Choose correct! in GTA 6 Jason Duval X Lucia #gta6 #shorts [0:07]
-   Creative art Zone  · YouTube · 8.7M views · 498.6K/hr · 17h ago
-   https://youtu.be/_MKZErwmc8g
-2. #gta6#avengers#shorts [0:13]
-   GTA6·罪城超英狂徒 · YouTube · 5.2M views · 404.4K/hr · 13h ago
-   https://youtu.be/gQ-e2oUtljA
-3. What color are Lucia gloves? | GTA 6 Jeson & Lucia #gta6 #grandtheftauto6 #papercraft [0:06]
-   STH · YouTube · 5.8M views · 315.9K/hr · 18h ago
-   https://youtu.be/t9qc1wxCRw4
-4. Which one is correct in GTA 6 ? Jason & Lucia #gta6  #art #shorts #gaming [0:07]
-   Artistic Studioo · YouTube · 2.6M views · 298.5K/hr · 9h ago
-   https://youtu.be/REH_jtdXL58
-5. NUNCA VENGAS A ESTE FARO DE NOCHE EN GTA 6 [1:03]
-   Cano · YouTube · 3.9M views · 109.5K/hr · 36h ago
-   https://youtu.be/MrUmXti2UVU
-6. Coolest ending in gta 6!❤️‍🩹😭|#shorts #gta5 #gta #gta6 [0:31]
-   W Razexss · YouTube · 2.6M views · 119.8K/hr · 22h ago
-   https://youtu.be/KcpcEN735S4
-7. Lucia's Laugh in Real Life 😂 Manni Perez at The Game Awards #GTA6 #Shorts [0:10]
-   Nayem Heist · YouTube · 1.3M views · 94.2K/hr · 14h ago
-   https://youtu.be/5dkwSZTJH8Q
-8. #gta#gta6#shorts [0:08]
-   GTA6-直驱赛道 · YouTube · 2.2M views · 112.2K/hr · 20h ago
-   https://youtu.be/FhpIRngD3jo
+1. GTA VI mei spiderman #comedy #funny #cutebaby #shortsfeed #viralvideo [0:15]
+   Happy Fleet · YouTube · 15.1M views · 1.0M/hr · 15h ago
+   https://youtu.be/H1upiqRme6w
+2. 不如跳舞 #gta  #gta6  #shorts [0:10]
+   GTA6-猎魔都市 · YouTube · 11.9M views · 739.1K/hr · 16h ago
+   https://youtu.be/W1RBpMIMHhY
+3. Choose correct! Orange or Blue? GTA 6 Jason X Lucia 🧡💙 #gta6 #shorts #gta [0:06]
+   Didi Peel · YouTube · 4.6M views · 417.4K/hr · 11h ago
+   https://youtu.be/TjY5HC52pBU
+4. 鲁米太害怕了#gta  #gta6  #shorts #kpop [0:45]
+   Mu Mu Life Diary · YouTube · 3.1M views · 221.2K/hr · 14h ago
+   https://youtu.be/E_gbT9Hv6BQ
+5. #gta#gta6#shorts [0:12]
+   GTA6-直驱赛道 · YouTube · 2.1M views · 192.1K/hr · 11h ago
+   https://youtu.be/8pQlpek5fwc
+6. Tu Abuelo Va al TACÓN de GTA 6👠😳#comedia [0:18]
+   YERRIKILLERXD · YouTube · 920.2K views · 143.2K/hr · 6h ago
+   https://youtu.be/bbbC0XZN_8M
+7. 模仿大赛 #gta  #gta6  #shorts [0:15]
+   Sichuan couple · YouTube · 2.0M views · 153.2K/hr · 13h ago
+   https://youtu.be/KawA2qogX64
+8. GTA VI New Character 🤯😱🔥#gta #gta6 #grandtheftauto6 #shorts [0:10]
+   CraftVerse Paper · YouTube · 5.6M views · 152.5K/hr · 37h ago
+   https://youtu.be/a0M-BHWCOvM
 
 *🎬 HOT VIDEOS*
-1. Grand Theft Auto 6 IS A PERFECTLY BALANCED GAME WITH NO EXPLOITS [27:18]
-   The Spiffing Brit · YouTube · 932.3K views · 59.4K/hr · 16h ago
-   https://youtu.be/bD26LL465SA
-2. TEORI KONSPIRASI GTA VI | #NERROR [32:33]
-   Nessie Judge · YouTube · 622.5K views · 29.0K/hr · 21h ago
-   https://youtu.be/EQXm3q968fw
-3. УЛИЧНЫЕ ГОНКИ ЗАКОНЧИЛИСЬ АВАРИЕЙ…. ОН ПОГИБ!  (ПРОХОЖДЕНИЕ GTA VI #23) [58:39]
-   Bulkin · YouTube · 224.2K views · 11.7K/hr · 19h ago
-   https://youtu.be/6bdGCBuhxlI
-4. GTA 6 - NEW BEST CARS?! The Statistically Best Vehicle Builds in GTA VI [24:43]
-   IceManIsaac · YouTube · 289.3K views · 16.5K/hr · 18h ago
-   https://youtu.be/SNFoPakF0W8
-5. The Race to Port GTA 6 on PC [10:08]
-   Techquickie · YouTube · 216.8K views · 16.3K/hr · 13h ago
-   https://youtu.be/tzD4IrScQWU
-6. I Busted 38 MYTHS in GTA 6 [30:28]
-   Caylus   · YouTube · 225.7K views · 17.5K/hr · 13h ago
-   https://youtu.be/FGgMG-I5h_U
-7. 20 Minutes of Useless Information in GTA 6 [20:41]
-   Dr Mod · YouTube · 306.7K views · 15.2K/hr · 20h ago
-   https://youtu.be/M6xksoRvnOw
-8. 【有感筆電】帶我的女朋友玩GTA 6，會有怎樣的後果？！居然玩到被所有警察追殺.. (搶飛機、跳傘、搶劫 全做了) [18:58]
-   有感筆電 Daptoper · YouTube · 324.7K views · 14.1K/hr · 23h ago
-   https://youtu.be/Hx6E3p5PbxY
+1. Is GTA6's Airport Realistic? [33:36]
+   Any Austin · YouTube · 715.4K views · 108.7K/hr · 7h ago
+   https://youtu.be/GC7B2ronOWE
+2. GTA 6 - Breaking The Game With 6 Stars [38:05]
+   VanossGaming · YouTube · 470.5K views · 27.2K/hr · 17h ago
+   https://youtu.be/kPIFsKUj3cE
+3. GTA 6: 10 Updates Rockstar Would REGRET Ignoring [16:49]
+   gameranx · YouTube · 171.3K views · 25.7K/hr · 7h ago
+   https://youtu.be/8p0_ecECbI8
+4. I Snuck Inside The PRISON In GTA 6.. [17:38]
+   FoltynGaming · YouTube · 138.0K views · 23.6K/hr · 6h ago
+   https://youtu.be/LC0fP-fqGrY
+5. GTA 6 mais je dois BRISER AUCUNE LOI !  [23:32]
+   MichouGaming · YouTube · 210.3K views · 20.9K/hr · 10h ago
+   https://youtu.be/ym_xnvFdWig
+6. ДЖЕЙСОН СПИТ, ЛУСИЯ РАБОТАЕТ ► GTA 6 #14 [50:27]
+   Kuplinov ► Play · YouTube · 193.7K views · 14.8K/hr · 13h ago
+   https://youtu.be/WcLCnIqUygE
+7. GTA 6 DA BU GİZLİ ARABAYI KİMSE AÇAMADI - GTA 6 [40:03]
+   TÜRKPRO · YouTube · 320.6K views · 17.7K/hr · 18h ago
+   https://youtu.be/pUHqpZSmPbg
+8. 武器を一切使わず手配度０で強盗を成功させる方法がヤバい　【GTA6】 [19:42]
+   ブラックナイト山田 · YouTube · 300.0K views · 18.1K/hr · 17h ago
+   https://youtu.be/nVd4s0bYDvs
 
 *🎙️ PODCASTS*
-1. GTA 6 Mythbusters: Episode 1 (Busting 12 Myths!) [15:15]
-   TGG · YouTube · 161.9K views · 14.8K/hr · 11h ago
-   https://youtu.be/lkAAitXY1_8
-2. GTA 6 FAILS - #16 (GTA 6 Funny Moments) [22:16]
-   Red Arcade · YouTube · 232.5K views · 17.3K/hr · 13h ago
-   https://youtu.be/_1eW62vPlqQ
-3. 20 CRAZY Easter Eggs in GTA 6 - Episode 2 [12:55]
-   PlayStationGrenade · YouTube · 71.5K views · 4.8K/hr · 15h ago
-   https://youtu.be/LjAm__FWPug
-4. The Internet's WILDEST Jensen Huang Theory [0:14]
-   Valuetainment · YouTube · 29.2K views · 2.3K/hr · 13h ago
-   https://youtu.be/1G4bEw0B0BY
-5. Andrew Santino's Reaction to Bobby Lee in GTA 6 😭 [0:27]
-   That's The Bit · YouTube · 13.8K views · 1.5K/hr · 9h ago
-   https://youtu.be/nQduztTENow
-6. The real reason Rockstar delayed GTA 6 💀 | 2 Bears 1 Cave Ep. 351 [0:21]
-   The Untold Hub · YouTube · 22.8K views · 1.2K/hr · 19h ago
-   https://youtu.be/WCzdwkBTZaA
-7. GTA 6 Had Him Ready to Shut Down His Entire Business! #theinsidedeal #samschneider #podcas [0:15]
-   PODN’T · YouTube · 20.9K views · 1.3K/hr · 17h ago
-   https://youtu.be/idM4O-7QUIU
-8. This CEO shut down his office for GTA 6 #short #gta6 #podcastclips [0:17]
-   Mind X Official · YouTube · 17.4K views · 1.0K/hr · 17h ago
-   https://youtu.be/VJBKiU4fHqU
+1. IS GTA 6 REALLY BETTER THAN GTA 5? 👀🔥 | #podcast [0:24]
+   CoverageClips · YouTube · 18.4K views · 979/hr · 19h ago
+   https://youtu.be/NWq8ve7fYfA
+2. Is Playing GTA 6 Cheating...⁉️⁉️ #podcast #youshouldknow #yskpodcast [1:02]
+   YSK Podcast Clipper · YouTube · 2.9K views · 714/hr · 4h ago
+   https://youtu.be/E2aAcQJ8qx0
+3. GTA 6 JUST GOT DETHRONED [8:23]
+   Side Scrollers Bits · YouTube · 6.8K views · 567/hr · 12h ago
+   https://youtu.be/SR9F8x3jTCE
+4. He literally shut his office for gta 6 🤯 #insidedealpodcast [0:11]
+   Carat Wealth · YouTube · 5.0K views · 751/hr · 7h ago
+   https://youtu.be/8CH3OtBk1CM
+5. #TheInsideDeal #SamSchneider #shortshelp  Shut Down His Office for GTA 6@InsideDealPodcast [0:40]
+   The viral spot · YouTube · 1.9K views · 454/hr · 4h ago
+   https://youtu.be/ARAPEC_jy0U
+6. Real Estate CEO Shuts Down Office For GTA VI 👀 | Watch full on The Inside Deal @InsideDeal [0:14]
+   trendvaultmedia · YouTube · 1.8K views · 431/hr · 4h ago
+   https://youtu.be/qmq0-Rf8D64
+7. Imagine your boss CLOSING the office for GTA 6.🤩😬 #theinsidedeal #samschneider #podcast [0:25]
+   Mic Drops · YouTube · 4.1K views · 419/hr · 10h ago
+   https://youtu.be/Gw9YAxB1CV4
+8. BOBBY LEE'S IN GTA6?😱 [0:47]
+   Dawg Archives · YouTube · 1.7K views · 343/hr · 5h ago
+   https://youtu.be/UrgiAUGRN4A
 
 *📼 STREAM VODs*
-1. Granny Live 😉😱| GRANNY GAMEPLAY | #shorts #shortsfeed #shortslive #granny #horror #gta6 [1:00:39]
-   BOBIislive · YouTube · 863.4K views · 172.1K/hr · 5h ago
-   https://youtu.be/Y5cXXm50Tz4
-2. Granny Legacy👿🚪| GRANNY GAMEPLAY | #shorts #shortsfeed #shortslive #granny #horror #gta6 [9:09:24]
-   DANI IS LIVE STREAMER · YouTube · 1.0M views · 125.0K/hr · 8h ago
-   https://youtu.be/fvSWJ1TDCTg
-3. GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 51  NO COMMENTRY PS5 LIVE GAMEPLAY [4:04:42]
-   Rk gaming world · YouTube · 1.5M views · 105.1K/hr · 14h ago
-   https://youtu.be/1v4t5nu5Ow0
-4. Granny Live 😉😱| GRANNY GAMEPLAY | #shorts #shortsfeed #shortslive #granny #horror #gta6 [1:01:13]
-   BOBIislive · YouTube · 1.1M views · 51.9K/hr · 21h ago
-   https://youtu.be/Hz9JHjt6uz4
-5. 🔴 GTA 6 LIVE | From Clock-In to Close | Let’s Go to Work Day 13 | PS5 Pro 60 FPS Frame Gen [10:01:05]
-   SteveTheGamer55 · YouTube · 57.9K views · 40.2K/hr · 1h ago
-   https://youtu.be/kb7_zAYz5U8
-6. GTA 6 DLSS 5 60FPS Gameplay: Bank, Jewelry, Gas Station Robberys, Easter Eggs | LIVE [4:54:34]
-   ACFastLane · YouTube · 237.5K views · 34.3K/hr · 7h ago
-   https://youtu.be/exdyFLHcSqU
-7. LUCIA CHEATING ON JASON | GTA 6 GAMEPLAY #22 [1:09:29]
-   Dattrax Gaming · YouTube · 112.8K views · 19.0K/hr · 6h ago
-   https://youtu.be/atZLamp_TO4
-8. GTA 6 Until My Butt Stinks.. | Day 15 [5:35:15]
-   Lean McQueen · YouTube · 258.2K views · 25.1K/hr · 10h ago
-   https://youtu.be/AwbmHXLriHE
+1. GTAVI JASON LUCIA MANDY ROMANCE SCENE  PART 56  NO COMMENTRY PS5 LIVE GAMEPLAY [6:15:26]
+   Rk gaming world · YouTube · 827.5K views · 182.6K/hr · 5h ago
+   https://youtu.be/k5g26QF3iak
+2. EXPLORING GTA 6 with CHEATS! 🔥 DATTRAX [2:51:12]
+   Dattrax Plays · YouTube · 278.7K views · 31.3K/hr · 9h ago
+   https://youtu.be/s_2YRYB_haU
+3. GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 55 NO COMMENTRY PS5 LIVE GAMEPLAY [3:11:12]
+   Rk gaming world · YouTube · 459.2K views · 32.6K/hr · 14h ago
+   https://youtu.be/jBwnzNWd51U
+4. تختيم قراند 6 سرقت سيارة بوغاتي | (16) GTA 6 [1:17:11]
+   شبكة العاب العرب | Arab Games Network · YouTube · 198.6K views · 14.1K/hr · 14h ago
+   https://youtu.be/7IqufrSqqTA
+5. GTA 6 ARRASA CON TODO 🥇 - The Game Awards 2026 ft. Mangel y Orslok [5:16:53]
+   IlloJuan · YouTube · 162.6K views · 15.0K/hr · 11h ago
+   https://youtu.be/DninrC0DSgc
+6. Trọn bộ phá đảo GTA 6! [3:05:56]
+   Cá Khô · YouTube · 182.3K views · 13.9K/hr · 13h ago
+   https://youtu.be/RNUBbFmLnXY
+7. GTA 6 Walkthrough Gameplay Part 24 - THE BOSS (GRAND THEFT AUTO 6) [1:16:36]
+   theRadBrad · YouTube · 94.9K views · 9.4K/hr · 10h ago
+   https://youtu.be/f2khMvEBXls
+8. #1 Best Driver In GTA VI | Grand Theft Auto VI [3:22:44]
+   Pryta · YouTube · 204.3K views · 11.8K/hr · 17h ago
+   https://youtu.be/OEy1dzOcWEM
 
 *✂️ TWITCH CLIPS*
-1. Evicted from yet another house, Erobb dances with his new girl from Antarctica [0:21]
-   erobb221 · Twitch · 6.5K views · 8h ago
-   https://www.twitch.tv/erobb221/clip/ElatedComfortableNoodleTBTacoRight-MAQx7BXD5W_5-kBl
-2. ON THE STATUE??? [0:42]
-   carmen · Twitch · 705 views · 10h ago
-   https://www.twitch.tv/carmen/clip/ThoughtfulSplendidTireThisIsSparta-Gfg7dyWLKYh3baQw
-3. BRO WTF [1:00]
-   yourragegaming · Twitch · 351 views · 6h ago
-   https://www.twitch.tv/yourragegaming/clip/RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu
-4. Chimp having fun [0:46]
-   Aryssa614 · Twitch · 672 views · 17h ago
-   https://www.twitch.tv/aryssa614/clip/CoweringCrowdedBatteryPeteZaroll-Wfsvv43ARMHltR_u
-5. 15 самая плохая концовка [0:21]
-   VooDooSh · Twitch · 239 views · 7h ago
-   https://www.twitch.tv/voodoosh/clip/TriangularSuccessfulOwlBrainSlug-0F_iTD0ORmPMJMgl
-6. Gelandet wie ein Macher [0:29]
-   Bonjwa · Twitch · 371 views · 13h ago
-   https://www.twitch.tv/bonjwa/clip/EsteemedCleverChickenDancingBanana-C9BOQEkKncBricrG
-7. ビーチで乱射する男😨 [0:30]
-   たいじ_たいちゃんねる · Twitch · 331 views · 11h ago
-   https://www.twitch.tv/yaritaiji/clip/SassyClumsyArtichokeBCWarrior-5YI8rDI3ZfUBJpQb
-8. Классная система лояльности [0:21]
-   VooDooSh · Twitch · 205 views · 7h ago
-   https://www.twitch.tv/voodoosh/clip/WonderfulVictoriousWebPeanutButterJellyTime-LH86U1KqVuQkuDmk
+1. PIGEON DOWN [0:30]
+   Vinesauce · Twitch · 749 views · 4h ago
+   https://www.twitch.tv/vinesauce/clip/CovertCarefulBasenjiBudStar-apRWx12NylFucQm1
+2. Пацаны с огоньком [1:00]
+   DinIceTea · Twitch · 372 views · 4h ago
+   https://www.twitch.tv/dinicetea/clip/ResilientAffluentKuduAMPEnergy-QjzueMGMtkJJb10S
+3. НА ЮТУБЕ [0:50]
+   DinIceTea · Twitch · 499 views · 6h ago
+   https://www.twitch.tv/dinicetea/clip/InterestingBreakableGaragePermaSmug-7kSk3Ri-PURDdHhg
+4. bmx [1:00]
+   DinIceTea · Twitch · 259 views · 3h ago
+   https://www.twitch.tv/dinicetea/clip/OriginalObliquePastaHassanChop-snPr2edemGYF_7lL
+5. LMAO [0:52]
+   vei · Twitch · 546 views · 7h ago
+   https://www.twitch.tv/vei/clip/AltruisticAthleticTurnipTinyFace-CjgIBaNJev16EAwq
+6. гайд на камеру [1:00]
+   DinIceTea · Twitch · 449 views · 6h ago
+   https://www.twitch.tv/dinicetea/clip/RoundStrangeGoldfishKAPOW-Fnr21Z6k8WN4zQff
+7. откуда вылез? [1:00]
+   DinIceTea · Twitch · 329 views · 4h ago
+   https://www.twitch.tv/dinicetea/clip/ArtisticPeppyMarrowGrammarKing-lbAdblT7V8apcNNC
+8. Scooter Revenge [0:17]
+   Vinesauce · Twitch · 430 views · 6h ago
+   https://www.twitch.tv/vinesauce/clip/EagerAgileRabbitGingerPower-PQSfernAT7a66IVg
